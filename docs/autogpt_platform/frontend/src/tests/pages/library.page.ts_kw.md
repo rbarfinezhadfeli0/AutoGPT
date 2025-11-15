@@ -1,0 +1,68 @@
+# Keywords: library.page.ts
+
+## File
+`autogpt_platform/frontend/src/tests/pages/library.page.ts`
+
+## Keywords Index
+
+- **Agent**: Identifier: Agent [↗](library.page.ts_docs.md#agent)
+- **LibraryPage**: Identifier: LibraryPage [↗](library.page.ts_docs.md#librarypage)
+- **countText**: Identifier: countText [↗](library.page.ts_docs.md#counttext)
+- **match**: Identifier: match [↗](library.page.ts_docs.md#match)
+- **agentCards**: Identifier: agentCards [↗](library.page.ts_docs.md#agentcards)
+- **searchInput**: Identifier: searchInput [↗](library.page.ts_docs.md#searchinput)
+- **clearButton**: Identifier: clearButton [↗](library.page.ts_docs.md#clearbutton)
+- **sortCombobox**: Identifier: sortCombobox [↗](library.page.ts_docs.md#sortcombobox)
+- **currentOption**: Identifier: currentOption [↗](library.page.ts_docs.md#currentoption)
+- **dialog**: Identifier: dialog [↗](library.page.ts_docs.md#dialog)
+- **uploadButton**: Identifier: uploadButton [↗](library.page.ts_docs.md#uploadbutton)
+- **agents**: Identifier: agents [↗](library.page.ts_docs.md#agents)
+- **card**: Identifier: card [↗](library.page.ts_docs.md#card)
+- **name**: Identifier: name [↗](library.page.ts_docs.md#name)
+- **description**: Identifier: description [↗](library.page.ts_docs.md#description)
+- **seeRunsLink**: Identifier: seeRunsLink [↗](library.page.ts_docs.md#seerunslink)
+- **openInBuilderLink**: Identifier: openInBuilderLink [↗](library.page.ts_docs.md#openinbuilderlink)
+- **seeRunsUrl**: Identifier: seeRunsUrl [↗](library.page.ts_docs.md#seerunsurl)
+- **openInBuilderUrl**: Identifier: openInBuilderUrl [↗](library.page.ts_docs.md#openinbuilderurl)
+- **idMatch**: Identifier: idMatch [↗](library.page.ts_docs.md#idmatch)
+- **id**: Identifier: id [↗](library.page.ts_docs.md#id)
+- **agentCard**: Identifier: agentCard [↗](library.page.ts_docs.md#agentcard)
+- **builderLink**: Identifier: builderLink [↗](library.page.ts_docs.md#builderlink)
+- **alertText**: Identifier: alertText [↗](library.page.ts_docs.md#alerttext)
+- **noAgentsText**: Identifier: noAgentsText [↗](library.page.ts_docs.md#noagentstext)
+- **initialCount**: Identifier: initialCount [↗](library.page.ts_docs.md#initialcount)
+- **newCount**: Identifier: newCount [↗](library.page.ts_docs.md#newcount)
+- **finalCount**: Identifier: finalCount [↗](library.page.ts_docs.md#finalcount)
+- **hasMore**: Identifier: hasMore [↗](library.page.ts_docs.md#hasmore)
+- **allAgents**: Identifier: allAgents [↗](library.page.ts_docs.md#allagents)
+- **previousCount**: Identifier: previousCount [↗](library.page.ts_docs.md#previouscount)
+- **currentCount**: Identifier: currentCount [↗](library.page.ts_docs.md#currentcount)
+- **maxAttempts**: Identifier: maxAttempts [↗](library.page.ts_docs.md#maxattempts)
+- **attempts**: Identifier: attempts [↗](library.page.ts_docs.md#attempts)
+- **currentAgents**: Identifier: currentAgents [↗](library.page.ts_docs.md#currentagents)
+- **stableChecks**: Identifier: stableChecks [↗](library.page.ts_docs.md#stablechecks)
+- **maxChecks**: Identifier: maxChecks [↗](library.page.ts_docs.md#maxchecks)
+- **newAgentsLoaded**: Identifier: newAgentsLoaded [↗](library.page.ts_docs.md#newagentsloaded)
+- **getLibraryTab**: Identifier: getLibraryTab [↗](library.page.ts_docs.md#getlibrarytab)
+- **getAgentCards**: Identifier: getAgentCards [↗](library.page.ts_docs.md#getagentcards)
+- **getNewRunButton**: Identifier: getNewRunButton [↗](library.page.ts_docs.md#getnewrunbutton)
+- **getAgentTitle**: Identifier: getAgentTitle [↗](library.page.ts_docs.md#getagenttitle)
+- **navigateToLibrary**: Identifier: navigateToLibrary [↗](library.page.ts_docs.md#navigatetolibrary)
+- **clickFirstAgent**: Identifier: clickFirstAgent [↗](library.page.ts_docs.md#clickfirstagent)
+- **firstAgent**: Identifier: firstAgent [↗](library.page.ts_docs.md#firstagent)
+- **navigateToAgentByName**: Identifier: navigateToAgentByName [↗](library.page.ts_docs.md#navigatetoagentbyname)
+- **clickRunButton**: Identifier: clickRunButton [↗](library.page.ts_docs.md#clickrunbutton)
+- **runButton**: Identifier: runButton [↗](library.page.ts_docs.md#runbutton)
+- **runAgainButton**: Identifier: runAgainButton [↗](library.page.ts_docs.md#runagainbutton)
+- **clickNewRunButton**: Identifier: clickNewRunButton [↗](library.page.ts_docs.md#clicknewrunbutton)
+- **runAgent**: Identifier: runAgent [↗](library.page.ts_docs.md#runagent)
+- **waitForAgentPageLoad**: Identifier: waitForAgentPageLoad [↗](library.page.ts_docs.md#waitforagentpageload)
+- **getAgentName**: Identifier: getAgentName [↗](library.page.ts_docs.md#getagentname)
+- **isLoaded**: Identifier: isLoaded [↗](library.page.ts_docs.md#isloaded)
+- **waitForRunToComplete**: Identifier: waitForRunToComplete [↗](library.page.ts_docs.md#waitforruntocomplete)
+- **getRunStatus**: Identifier: getRunStatus [↗](library.page.ts_docs.md#getrunstatus)
+
+
+---
+*Total keywords extracted: 56*
+*Generated: 2025-11-15T12:56:29.804606*

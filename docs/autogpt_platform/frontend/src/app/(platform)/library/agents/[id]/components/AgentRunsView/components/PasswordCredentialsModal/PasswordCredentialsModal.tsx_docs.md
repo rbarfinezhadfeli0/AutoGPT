@@ -1,0 +1,186 @@
+# Documentation: PasswordCredentialsModal.tsx
+
+## File Metadata
+- **Path**: `autogpt_platform/frontend/src/app/(platform)/library/agents/[id]/components/AgentRunsView/components/PasswordCredentialsModal/PasswordCredentialsModal.tsx`
+- **Size**: 3793 bytes
+- **Lines**: 141
+- **Type**: .tsx
+- **Last Modified**: 2025-11-15T12:52:23.516894
+
+## Original Source
+
+```tsx
+import { z } from "zod";
+import { useForm } from "react-hook-form";
+import { zodResolver } from "@hookform/resolvers/zod";
+import { Input } from "@/components/atoms/Input/Input";
+import { Button } from "@/components/atoms/Button/Button";
+import { Dialog } from "@/components/molecules/Dialog/Dialog";
+import { Form, FormField } from "@/components/__legacy__/ui/form";
+import useCredentials from "@/hooks/useCredentials";
+import {
+  BlockIOCredentialsSubSchema,
+  CredentialsMetaInput,
+} from "@/lib/autogpt-server-api/types";
+
+type Props = {
+  schema: BlockIOCredentialsSubSchema;
+  open: boolean;
+  onClose: () => void;
+  onCredentialsCreate: (creds: CredentialsMetaInput) => void;
+  siblingInputs?: Record<string, any>;
+};
+
+export function PasswordCredentialsModal({
+  schema,
+  open,
+  onClose,
+  onCredentialsCreate,
+  siblingInputs,
+}: Props) {
+  const credentials = useCredentials(schema, siblingInputs);
+
+  const formSchema = z.object({
+    username: z.string().min(1, "Username is required"),
+    password: z.string().min(1, "Password is required"),
+    title: z.string().min(1, "Name is required"),
+  });
+
+  const form = useForm<z.infer<typeof formSchema>>({
+    resolver: zodResolver(formSchema),
+    defaultValues: {
+      username: "",
+      password: "",
+      title: "",
+    },
+  });
+
+  if (
+    !credentials ||
+    credentials.isLoading ||
+    !credentials.supportsUserPassword
+  ) {
+    return null;
+  }
+
+  const { provider, providerName, createUserPasswordCredentials } = credentials;
+
+  async function onSubmit(values: z.infer<typeof formSchema>) {
+    const newCredentials = await createUserPasswordCredentials({
+      username: values.username,
+      password: values.password,
+      title: values.title,
+    });
+    onCredentialsCreate({
+      provider,
+      id: newCredentials.id,
+      type: "user_password",
+      title: newCredentials.title,
+    });
+  }
+
+  return (
+    <Dialog
+      title={`Add new username & password for ${providerName}`}
+      controlled={{
+        isOpen: open,
+        set: (isOpen) => {
+          if (!isOpen) onClose();
+        },
+      }}
+      onClose={onClose}
+      styling={{
+        maxWidth: "25rem",
+      }}
+    >
+      <Dialog.Content>
+        <Form {...form}>
+          <form
+            onSubmit={form.handleSubmit(onSubmit)}
+            className="space-y-2 pt-4"
+          >
+            <FormField
+              control={form.control}
+              name="username"
+              render={({ field }) => (
+                <Input
+                  id="username"
+                  label="Username"
+                  type="text"
+                  placeholder="Enter username..."
+                  size="small"
+                  {...field}
+                />
+              )}
+            />
+            <FormField
+              control={form.control}
+              name="password"
+              render={({ field }) => (
+                <Input
+                  id="password"
+                  label="Password"
+                  type="password"
+                  placeholder="Enter password..."
+                  size="small"
+                  {...field}
+                />
+              )}
+            />
+            <FormField
+              control={form.control}
+              name="title"
+              render={({ field }) => (
+                <Input
+                  id="title"
+                  label="Name"
+                  type="text"
+                  placeholder="Enter a name for this user login..."
+                  size="small"
+                  {...field}
+                />
+              )}
+            />
+            <Button type="submit" size="small" className="min-w-68">
+              Save & use this user login
+            </Button>
+          </form>
+        </Form>
+      </Dialog.Content>
+    </Dialog>
+  );
+}
+
+```
+
+
+
+## Overview
+
+TypeScript React component containing 141 lines of code.
+
+## Detailed Analysis
+
+- Import statements: 18
+
+## Related Files
+
+See folder index: [autogpt_platform/frontend/src/app/(platform)/library/agents/[id]/components/AgentRunsView/components/PasswordCredentialsModal/index.md](./index.md)
+
+## Usage & Examples
+
+This file is part of the AutoGPT project. Refer to the main repository documentation for usage examples.
+
+## Performance & Security Notes
+
+- File size: 3.70 KB
+- Security: Review for sensitive data before deployment
+- No automated security scan performed (manual review recommended)
+
+## Testing
+
+Refer to test files in the same directory or `tests/` folder if available.
+
+---
+*Generated by World's Best Repo Book Generator*
+*Timestamp: 2025-11-15T12:56:30.728455*

@@ -1,0 +1,65 @@
+# Keywords: OldAgentLibraryView.tsx
+
+## File
+`autogpt_platform/frontend/src/app/(platform)/library/agents/[id]/components/OldAgentLibraryView/OldAgentLibraryView.tsx`
+
+## Keywords Index
+
+- **OldAgentLibraryView**: Identifier: OldAgentLibraryView [↗](OldAgentLibraryView.tsx_docs.md#oldagentlibraryview)
+- **toastOnFail**: Identifier: toastOnFail [↗](OldAgentLibraryView.tsx_docs.md#toastonfail)
+- **router**: Identifier: router [↗](OldAgentLibraryView.tsx_docs.md#router)
+- **api**: Identifier: api [↗](OldAgentLibraryView.tsx_docs.md#api)
+- **agentRunsQuery**: Identifier: agentRunsQuery [↗](OldAgentLibraryView.tsx_docs.md#agentrunsquery)
+- **agentRuns**: Identifier: agentRuns [↗](OldAgentLibraryView.tsx_docs.md#agentruns)
+- **selectedSchedule**: Identifier: selectedSchedule [↗](OldAgentLibraryView.tsx_docs.md#selectedschedule)
+- **openRunDraftView**: Identifier: openRunDraftView [↗](OldAgentLibraryView.tsx_docs.md#openrundraftview)
+- **selectRun**: Identifier: selectRun [↗](OldAgentLibraryView.tsx_docs.md#selectrun)
+- **selectPreset**: Identifier: selectPreset [↗](OldAgentLibraryView.tsx_docs.md#selectpreset)
+- **selectSchedule**: Identifier: selectSchedule [↗](OldAgentLibraryView.tsx_docs.md#selectschedule)
+- **graphVersions**: Identifier: graphVersions [↗](OldAgentLibraryView.tsx_docs.md#graphversions)
+- **loadingGraphVersions**: Identifier: loadingGraphVersions [↗](OldAgentLibraryView.tsx_docs.md#loadinggraphversions)
+- **getGraphVersion**: Identifier: getGraphVersion [↗](OldAgentLibraryView.tsx_docs.md#getgraphversion)
+- **pendingGraph**: Identifier: pendingGraph [↗](OldAgentLibraryView.tsx_docs.md#pendinggraph)
+- **lastRefresh**: Identifier: lastRefresh [↗](OldAgentLibraryView.tsx_docs.md#lastrefresh)
+- **refreshPageData**: Identifier: refreshPageData [↗](OldAgentLibraryView.tsx_docs.md#refreshpagedata)
+- **newestAgentRunsResponse**: Identifier: newestAgentRunsResponse [↗](OldAgentLibraryView.tsx_docs.md#newestagentrunsresponse)
+- **newestAgentRuns**: Identifier: newestAgentRuns [↗](OldAgentLibraryView.tsx_docs.md#newestagentruns)
+- **latestRun**: Identifier: latestRun [↗](OldAgentLibraryView.tsx_docs.md#latestrun)
+- **latestPreset**: Identifier: latestPreset [↗](OldAgentLibraryView.tsx_docs.md#latestpreset)
+- **connectionToast**: Identifier: connectionToast [↗](OldAgentLibraryView.tsx_docs.md#connectiontoast)
+- **cancelDisconnectHandler**: Identifier: cancelDisconnectHandler [↗](OldAgentLibraryView.tsx_docs.md#canceldisconnecthandler)
+- **cancelConnectHandler**: Identifier: cancelConnectHandler [↗](OldAgentLibraryView.tsx_docs.md#cancelconnecthandler)
+- **detachExecUpdateHandler**: Identifier: detachExecUpdateHandler [↗](OldAgentLibraryView.tsx_docs.md#detachexecupdatehandler)
+- **newSelectedRun**: Identifier: newSelectedRun [↗](OldAgentLibraryView.tsx_docs.md#newselectedrun)
+- **fetchSchedules**: Identifier: fetchSchedules [↗](OldAgentLibraryView.tsx_docs.md#fetchschedules)
+- **deleteRun**: Identifier: deleteRun [↗](OldAgentLibraryView.tsx_docs.md#deleterun)
+- **deletePreset**: Identifier: deletePreset [↗](OldAgentLibraryView.tsx_docs.md#deletepreset)
+- **deleteSchedule**: Identifier: deleteSchedule [↗](OldAgentLibraryView.tsx_docs.md#deleteschedule)
+- **removedSchedule**: Identifier: removedSchedule [↗](OldAgentLibraryView.tsx_docs.md#removedschedule)
+- **newSchedules**: Identifier: newSchedules [↗](OldAgentLibraryView.tsx_docs.md#newschedules)
+- **handleCreatePresetFromRun**: Identifier: handleCreatePresetFromRun [↗](OldAgentLibraryView.tsx_docs.md#handlecreatepresetfromrun)
+- **downloadGraph**: Identifier: downloadGraph [↗](OldAgentLibraryView.tsx_docs.md#downloadgraph)
+- **copyAgent**: Identifier: copyAgent [↗](OldAgentLibraryView.tsx_docs.md#copyagent)
+- **agentActions**: Identifier: agentActions [↗](OldAgentLibraryView.tsx_docs.md#agentactions)
+- **runGraph**: Identifier: runGraph [↗](OldAgentLibraryView.tsx_docs.md#rungraph)
+- **onCreateSchedule**: Identifier: onCreateSchedule [↗](OldAgentLibraryView.tsx_docs.md#oncreateschedule)
+- **onCreatePreset**: Identifier: onCreatePreset [↗](OldAgentLibraryView.tsx_docs.md#oncreatepreset)
+- **onUpdatePreset**: Identifier: onUpdatePreset [↗](OldAgentLibraryView.tsx_docs.md#onupdatepreset)
+- **next/navigation**: Import: next/navigation [↗](OldAgentLibraryView.tsx_docs.md#next-navigation)
+- **nuqs**: Import: nuqs [↗](OldAgentLibraryView.tsx_docs.md#nuqs)
+- **React**: Import: React [↗](OldAgentLibraryView.tsx_docs.md#react)
+- **react**: Import: react [↗](OldAgentLibraryView.tsx_docs.md#react)
+- **DeleteConfirmDialog**: Import: DeleteConfirmDialog [↗](OldAgentLibraryView.tsx_docs.md#deleteconfirmdialog)
+- **type**: Import: type [↗](OldAgentLibraryView.tsx_docs.md#type)
+- **LoadingBox**: Import: LoadingBox [↗](OldAgentLibraryView.tsx_docs.md#loadingbox)
+- **cache**: Import: cache [↗](OldAgentLibraryView.tsx_docs.md#cache)
+- **backend**: Import: backend [↗](OldAgentLibraryView.tsx_docs.md#backend)
+- **GET_RESULTS**: Constant: GET_RESULTS [↗](OldAgentLibraryView.tsx_docs.md#get-results)
+- **COMPLETED**: Constant: COMPLETED [↗](OldAgentLibraryView.tsx_docs.md#completed)
+- **RUNNING**: Constant: RUNNING [↗](OldAgentLibraryView.tsx_docs.md#running)
+- **QUEUED**: Constant: QUEUED [↗](OldAgentLibraryView.tsx_docs.md#queued)
+
+
+---
+*Total keywords extracted: 53*
+*Generated: 2025-11-15T12:56:30.912207*

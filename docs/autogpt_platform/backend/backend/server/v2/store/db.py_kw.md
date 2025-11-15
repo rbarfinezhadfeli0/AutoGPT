@@ -1,0 +1,65 @@
+# Keywords: db.py
+
+## File
+`autogpt_platform/backend/backend/server/v2/store/db.py`
+
+## Keywords Index
+
+- **get_store_agents**: Identifier: get_store_agents [↗](db.py_docs.md#get-store-agents)
+- **log_search_term**: Identifier: log_search_term [↗](db.py_docs.md#log-search-term)
+- **get_store_agent_details**: Identifier: get_store_agent_details [↗](db.py_docs.md#get-store-agent-details)
+- **get_available_graph**: Identifier: get_available_graph [↗](db.py_docs.md#get-available-graph)
+- **get_store_agent_by_version_id**: Identifier: get_store_agent_by_version_id [↗](db.py_docs.md#get-store-agent-by-version-id)
+- **get_store_creators**: Identifier: get_store_creators [↗](db.py_docs.md#get-store-creators)
+- **get_store_creator_details**: Identifier: get_store_creator_details [↗](db.py_docs.md#get-store-creator-details)
+- **get_store_submissions**: Identifier: get_store_submissions [↗](db.py_docs.md#get-store-submissions)
+- **delete_store_submission**: Identifier: delete_store_submission [↗](db.py_docs.md#delete-store-submission)
+- **create_store_submission**: Identifier: create_store_submission [↗](db.py_docs.md#create-store-submission)
+- **edit_store_submission**: Identifier: edit_store_submission [↗](db.py_docs.md#edit-store-submission)
+- **create_store_version**: Identifier: create_store_version [↗](db.py_docs.md#create-store-version)
+- **create_store_review**: Identifier: create_store_review [↗](db.py_docs.md#create-store-review)
+- **get_user_profile**: Identifier: get_user_profile [↗](db.py_docs.md#get-user-profile)
+- **update_profile**: Identifier: update_profile [↗](db.py_docs.md#update-profile)
+- **get_my_agents**: Identifier: get_my_agents [↗](db.py_docs.md#get-my-agents)
+- **get_agent**: Identifier: get_agent [↗](db.py_docs.md#get-agent)
+- **_approve_sub_agent**: Identifier: _approve_sub_agent [↗](db.py_docs.md#-approve-sub-agent)
+- **_create_sub_agent_version_data**: Identifier: _create_sub_agent_version_data [↗](db.py_docs.md#-create-sub-agent-version-data)
+- **review_store_submission**: Identifier: review_store_submission [↗](db.py_docs.md#review-store-submission)
+- **get_admin_listings_with_versions**: Identifier: get_admin_listings_with_versions [↗](db.py_docs.md#get-admin-listings-with-versions)
+- **check_submission_already_approved**: Identifier: check_submission_already_approved [↗](db.py_docs.md#check-submission-already-approved)
+- **get_agent_as_admin**: Identifier: get_agent_as_admin [↗](db.py_docs.md#get-agent-as-admin)
+- **asyncio**: Import: asyncio [↗](db.py_docs.md#asyncio)
+- **logging**: Import: logging [↗](db.py_docs.md#logging)
+- **typing**: Import: typing [↗](db.py_docs.md#typing)
+- **datetime**: Import: datetime [↗](db.py_docs.md#datetime)
+- **Literal**: Import: Literal [↗](db.py_docs.md#literal)
+- **fastapi**: Import: fastapi [↗](db.py_docs.md#fastapi)
+- **prisma.enums**: Import: prisma.enums [↗](db.py_docs.md#prisma-enums)
+- **prisma.errors**: Import: prisma.errors [↗](db.py_docs.md#prisma-errors)
+- **prisma.models**: Import: prisma.models [↗](db.py_docs.md#prisma-models)
+- **prisma.types**: Import: prisma.types [↗](db.py_docs.md#prisma-types)
+- **backend.server.v2.store.exceptions**: Import: backend.server.v2.store.exceptions [↗](db.py_docs.md#backend-server-v2-store-exceptions)
+- **backend.server.v2.store.model**: Import: backend.server.v2.store.model [↗](db.py_docs.md#backend-server-v2-store-model)
+- **backend.data.db**: Import: backend.data.db [↗](db.py_docs.md#backend-data-db)
+- **transaction**: Import: transaction [↗](db.py_docs.md#transaction)
+- **backend.data.graph**: Import: backend.data.graph [↗](db.py_docs.md#backend-data-graph)
+- **backend.data.includes**: Import: backend.data.includes [↗](db.py_docs.md#backend-data-includes)
+- **AGENT_GRAPH_INCLUDE**: Import: AGENT_GRAPH_INCLUDE [↗](db.py_docs.md#agent-graph-include)
+- **backend.data.notifications**: Import: backend.data.notifications [↗](db.py_docs.md#backend-data-notifications)
+- **backend.notifications.notifications**: Import: backend.notifications.notifications [↗](db.py_docs.md#backend-notifications-notifications)
+- **queue_notification_async**: Import: queue_notification_async [↗](db.py_docs.md#queue-notification-async)
+- **backend.util.exceptions**: Import: backend.util.exceptions [↗](db.py_docs.md#backend-util-exceptions)
+- **DatabaseError**: Import: DatabaseError [↗](db.py_docs.md#databaseerror)
+- **backend.util.settings**: Import: backend.util.settings [↗](db.py_docs.md#backend-util-settings)
+- **Settings**: Import: Settings [↗](db.py_docs.md#settings)
+- **the**: Import: the [↗](db.py_docs.md#the)
+- **search**: Import: search [↗](db.py_docs.md#search)
+- **db**: Import: db [↗](db.py_docs.md#db)
+- **e**: Import: e [↗](db.py_docs.md#e)
+- **database**: Import: database [↗](db.py_docs.md#database)
+- **exc**: Import: exc [↗](db.py_docs.md#exc)
+
+
+---
+*Total keywords extracted: 53*
+*Generated: 2025-11-15T12:56:32.429822*

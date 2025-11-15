@@ -1,0 +1,66 @@
+# Keywords: app_colors.dart
+
+## File
+`classic/frontend/lib/constants/app_colors.dart`
+
+## Keywords Index
+
+- **AppColors**: Identifier: AppColors [↗](app_colors.dart_docs.md#appcolors)
+- **accentDeniedLight**: Identifier: accentDeniedLight [↗](app_colors.dart_docs.md#accentdeniedlight)
+- **accentAffirmativeLight**: Identifier: accentAffirmativeLight [↗](app_colors.dart_docs.md#accentaffirmativelight)
+- **accent4Light**: Identifier: accent4Light [↗](app_colors.dart_docs.md#accent4light)
+- **accent5Light**: Identifier: accent5Light [↗](app_colors.dart_docs.md#accent5light)
+- **newChatLight**: Identifier: newChatLight [↗](app_colors.dart_docs.md#newchatlight)
+- **adjustedPrimaryLight**: Identifier: adjustedPrimaryLight [↗](app_colors.dart_docs.md#adjustedprimarylight)
+- **primaryLight**: Identifier: primaryLight [↗](app_colors.dart_docs.md#primarylight)
+- **ultraWhiteLight**: Identifier: ultraWhiteLight [↗](app_colors.dart_docs.md#ultrawhitelight)
+- **whiteFillLight**: Identifier: whiteFillLight [↗](app_colors.dart_docs.md#whitefilllight)
+- **logsTextLight**: Identifier: logsTextLight [↗](app_colors.dart_docs.md#logstextlight)
+- **logsTitleUnselectedLight**: Identifier: logsTitleUnselectedLight [↗](app_colors.dart_docs.md#logstitleunselectedlight)
+- **neutral1Light**: Identifier: neutral1Light [↗](app_colors.dart_docs.md#neutral1light)
+- **neutralBetween1and2Light**: Identifier: neutralBetween1and2Light [↗](app_colors.dart_docs.md#neutralbetween1and2light)
+- **neutral2Light**: Identifier: neutral2Light [↗](app_colors.dart_docs.md#neutral2light)
+- **tooltipLight**: Identifier: tooltipLight [↗](app_colors.dart_docs.md#tooltiplight)
+- **chatHistoryTabLight**: Identifier: chatHistoryTabLight [↗](app_colors.dart_docs.md#chathistorytablight)
+- **cardLight**: Identifier: cardLight [↗](app_colors.dart_docs.md#cardlight)
+- **skilltreeBackgroundLight**: Identifier: skilltreeBackgroundLight [↗](app_colors.dart_docs.md#skilltreebackgroundlight)
+- **codeBlockArtefactsLight**: Identifier: codeBlockArtefactsLight [↗](app_colors.dart_docs.md#codeblockartefactslight)
+- **promptBarTestPanelLight**: Identifier: promptBarTestPanelLight [↗](app_colors.dart_docs.md#promptbartestpanellight)
+- **logsBackgroundLight**: Identifier: logsBackgroundLight [↗](app_colors.dart_docs.md#logsbackgroundlight)
+- **logsBarStrokeLight**: Identifier: logsBarStrokeLight [↗](app_colors.dart_docs.md#logsbarstrokelight)
+- **skillTreeTitleLight**: Identifier: skillTreeTitleLight [↗](app_colors.dart_docs.md#skilltreetitlelight)
+- **defaultLight**: Identifier: defaultLight [↗](app_colors.dart_docs.md#defaultlight)
+- **chatBackgroundLight**: Identifier: chatBackgroundLight [↗](app_colors.dart_docs.md#chatbackgroundlight)
+- **panelBackgroundLight**: Identifier: panelBackgroundLight [↗](app_colors.dart_docs.md#panelbackgroundlight)
+- **accentDeniedDark**: Identifier: accentDeniedDark [↗](app_colors.dart_docs.md#accentdenieddark)
+- **accentAffirmativeDark**: Identifier: accentAffirmativeDark [↗](app_colors.dart_docs.md#accentaffirmativedark)
+- **accent4Dark**: Identifier: accent4Dark [↗](app_colors.dart_docs.md#accent4dark)
+- **accent5Dark**: Identifier: accent5Dark [↗](app_colors.dart_docs.md#accent5dark)
+- **newChatDark**: Identifier: newChatDark [↗](app_colors.dart_docs.md#newchatdark)
+- **adjustedPrimaryDark**: Identifier: adjustedPrimaryDark [↗](app_colors.dart_docs.md#adjustedprimarydark)
+- **primaryDark**: Identifier: primaryDark [↗](app_colors.dart_docs.md#primarydark)
+- **ultraWhiteDark**: Identifier: ultraWhiteDark [↗](app_colors.dart_docs.md#ultrawhitedark)
+- **whiteFillDark**: Identifier: whiteFillDark [↗](app_colors.dart_docs.md#whitefilldark)
+- **logsTextDark**: Identifier: logsTextDark [↗](app_colors.dart_docs.md#logstextdark)
+- **logsTitleUnselectedDark**: Identifier: logsTitleUnselectedDark [↗](app_colors.dart_docs.md#logstitleunselecteddark)
+- **neutral1Dark**: Identifier: neutral1Dark [↗](app_colors.dart_docs.md#neutral1dark)
+- **neutralBetween1and2Dark**: Identifier: neutralBetween1and2Dark [↗](app_colors.dart_docs.md#neutralbetween1and2dark)
+- **neutral2Dark**: Identifier: neutral2Dark [↗](app_colors.dart_docs.md#neutral2dark)
+- **tooltipDark**: Identifier: tooltipDark [↗](app_colors.dart_docs.md#tooltipdark)
+- **chatHistoryTabDark**: Identifier: chatHistoryTabDark [↗](app_colors.dart_docs.md#chathistorytabdark)
+- **cardDark**: Identifier: cardDark [↗](app_colors.dart_docs.md#carddark)
+- **skilltreeBackgroundDark**: Identifier: skilltreeBackgroundDark [↗](app_colors.dart_docs.md#skilltreebackgrounddark)
+- **codeBlockArtefactsDark**: Identifier: codeBlockArtefactsDark [↗](app_colors.dart_docs.md#codeblockartefactsdark)
+- **promptBarTestPanelDark**: Identifier: promptBarTestPanelDark [↗](app_colors.dart_docs.md#promptbartestpaneldark)
+- **logsBackgroundDark**: Identifier: logsBackgroundDark [↗](app_colors.dart_docs.md#logsbackgrounddark)
+- **logsBarStrokeDark**: Identifier: logsBarStrokeDark [↗](app_colors.dart_docs.md#logsbarstrokedark)
+- **skillTreeTitleDark**: Identifier: skillTreeTitleDark [↗](app_colors.dart_docs.md#skilltreetitledark)
+- **defaultDark**: Identifier: defaultDark [↗](app_colors.dart_docs.md#defaultdark)
+- **chatBackgroundDark**: Identifier: chatBackgroundDark [↗](app_colors.dart_docs.md#chatbackgrounddark)
+- **panelBackgroundDark**: Identifier: panelBackgroundDark [↗](app_colors.dart_docs.md#panelbackgrounddark)
+- **package**: Import: package [↗](app_colors.dart_docs.md#package)
+
+
+---
+*Total keywords extracted: 54*
+*Generated: 2025-11-15T12:56:24.131687*

@@ -1,0 +1,161 @@
+# Documentation: iteration.py
+
+## File Metadata
+- **Path**: `autogpt_platform/backend/backend/blocks/iteration.py`
+- **Size**: 3831 bytes
+- **Lines**: 103
+- **Type**: .py
+- **Last Modified**: 2025-11-15T12:52:23.044888
+
+## Original Source
+
+```python
+from typing import Any
+
+from backend.data.block import (
+    Block,
+    BlockCategory,
+    BlockOutput,
+    BlockSchemaInput,
+    BlockSchemaOutput,
+)
+from backend.data.model import SchemaField
+from backend.util.json import loads
+
+
+class StepThroughItemsBlock(Block):
+    class Input(BlockSchemaInput):
+        items: list = SchemaField(
+            advanced=False,
+            description="The list or dictionary of items to iterate over",
+            placeholder="[1, 2, 3, 4, 5] or {'key1': 'value1', 'key2': 'value2'}",
+            default_factory=list,
+        )
+        items_object: dict = SchemaField(
+            advanced=False,
+            description="The list or dictionary of items to iterate over",
+            placeholder="[1, 2, 3, 4, 5] or {'key1': 'value1', 'key2': 'value2'}",
+            default_factory=dict,
+        )
+        items_str: str = SchemaField(
+            advanced=False,
+            description="The list or dictionary of items to iterate over",
+            placeholder="[1, 2, 3, 4, 5] or {'key1': 'value1', 'key2': 'value2'}",
+            default="",
+        )
+
+    class Output(BlockSchemaOutput):
+        item: Any = SchemaField(description="The current item in the iteration")
+        key: Any = SchemaField(
+            description="The key or index of the current item in the iteration",
+        )
+
+    def __init__(self):
+        super().__init__(
+            id="f66a3543-28d3-4ab5-8945-9b336371e2ce",
+            input_schema=StepThroughItemsBlock.Input,
+            output_schema=StepThroughItemsBlock.Output,
+            categories={BlockCategory.LOGIC},
+            description="Iterates over a list or dictionary and outputs each item.",
+            test_input={"items": [1, 2, 3, {"key1": "value1", "key2": "value2"}]},
+            test_output=[
+                ("item", 1),
+                ("key", 0),
+                ("item", 2),
+                ("key", 1),
+                ("item", 3),
+                ("key", 2),
+                ("item", {"key1": "value1", "key2": "value2"}),
+                ("key", 3),
+            ],
+            test_mock={},
+        )
+
+    async def run(self, input_data: Input, **kwargs) -> BlockOutput:
+        # Security fix: Add limits to prevent DoS from large iterations
+        MAX_ITEMS = 10000  # Maximum items to iterate
+        MAX_ITEM_SIZE = 1024 * 1024  # 1MB per item
+
+        for data in [input_data.items, input_data.items_object, input_data.items_str]:
+            if not data:
+                continue
+
+            # Limit string size before parsing
+            if isinstance(data, str):
+                if len(data) > MAX_ITEM_SIZE:
+                    raise ValueError(
+                        f"Input too large: {len(data)} bytes > {MAX_ITEM_SIZE} bytes"
+                    )
+                items = loads(data)
+            else:
+                items = data
+
+            # Check total item count
+            if isinstance(items, (list, dict)):
+                if len(items) > MAX_ITEMS:
+                    raise ValueError(f"Too many items: {len(items)} > {MAX_ITEMS}")
+
+            iteration_count = 0
+            if isinstance(items, dict):
+                # If items is a dictionary, iterate over its values
+                for key, value in items.items():
+                    if iteration_count >= MAX_ITEMS:
+                        break
+                    yield "item", value
+                    yield "key", key  # Fixed: should yield key, not item
+                    iteration_count += 1
+            else:
+                # If items is a list, iterate over the list
+                for index, item in enumerate(items):
+                    if iteration_count >= MAX_ITEMS:
+                        break
+                    yield "item", item
+                    yield "key", index
+                    iteration_count += 1
+
+```
+
+
+
+## Overview
+
+Python source file containing 103 lines of code.
+
+## Detailed Analysis
+
+- Functions defined: 2
+- Classes defined: 3
+- Import statements: 9
+
+### Classes
+
+- `StepThroughItemsBlock`
+- `Input`
+- `Output`
+
+### Functions
+
+- `__init__`
+- `run`
+
+## Related Files
+
+See folder index: [autogpt_platform/backend/backend/blocks/index.md](./index.md)
+
+## Usage & Examples
+
+This file is part of the AutoGPT project. Refer to the main repository documentation for usage examples.
+
+## Performance & Security Notes
+
+- File size: 3.74 KB
+- Security: Review for sensitive data before deployment
+- No automated security scan performed (manual review recommended)
+
+## Testing
+
+Refer to test files in the same directory or `tests/` folder if available.
+
+---
+*Generated by World's Best Repo Book Generator*
+*Timestamp: 2025-11-15T12:56:31.779596*

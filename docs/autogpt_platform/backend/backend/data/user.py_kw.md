@@ -1,0 +1,68 @@
+# Keywords: user.py
+
+## File
+`autogpt_platform/backend/backend/data/user.py`
+
+## Keywords Index
+
+- **get_or_create_user**: Identifier: get_or_create_user [↗](user.py_docs.md#get-or-create-user)
+- **get_user_by_id**: Identifier: get_user_by_id [↗](user.py_docs.md#get-user-by-id)
+- **get_user_email_by_id**: Identifier: get_user_email_by_id [↗](user.py_docs.md#get-user-email-by-id)
+- **get_user_by_email**: Identifier: get_user_by_email [↗](user.py_docs.md#get-user-by-email)
+- **update_user_email**: Identifier: update_user_email [↗](user.py_docs.md#update-user-email)
+- **create_default_user**: Identifier: create_default_user [↗](user.py_docs.md#create-default-user)
+- **get_user_integrations**: Identifier: get_user_integrations [↗](user.py_docs.md#get-user-integrations)
+- **update_user_integrations**: Identifier: update_user_integrations [↗](user.py_docs.md#update-user-integrations)
+- **migrate_and_encrypt_user_integrations**: Identifier: migrate_and_encrypt_user_integrations [↗](user.py_docs.md#migrate-and-encrypt-user-integrations)
+- **get_active_user_ids_in_timerange**: Identifier: get_active_user_ids_in_timerange [↗](user.py_docs.md#get-active-user-ids-in-timerange)
+- **get_active_users_ids**: Identifier: get_active_users_ids [↗](user.py_docs.md#get-active-users-ids)
+- **get_user_notification_preference**: Identifier: get_user_notification_preference [↗](user.py_docs.md#get-user-notification-preference)
+- **update_user_notification_preference**: Identifier: update_user_notification_preference [↗](user.py_docs.md#update-user-notification-preference)
+- **set_user_email_verification**: Identifier: set_user_email_verification [↗](user.py_docs.md#set-user-email-verification)
+- **disable_all_user_notifications**: Identifier: disable_all_user_notifications [↗](user.py_docs.md#disable-all-user-notifications)
+- **get_user_email_verification**: Identifier: get_user_email_verification [↗](user.py_docs.md#get-user-email-verification)
+- **generate_unsubscribe_link**: Identifier: generate_unsubscribe_link [↗](user.py_docs.md#generate-unsubscribe-link)
+- **unsubscribe_user_by_token**: Identifier: unsubscribe_user_by_token [↗](user.py_docs.md#unsubscribe-user-by-token)
+- **update_user_timezone**: Identifier: update_user_timezone [↗](user.py_docs.md#update-user-timezone)
+- **base64**: Import: base64 [↗](user.py_docs.md#base64)
+- **hashlib**: Import: hashlib [↗](user.py_docs.md#hashlib)
+- **hmac**: Import: hmac [↗](user.py_docs.md#hmac)
+- **logging**: Import: logging [↗](user.py_docs.md#logging)
+- **datetime**: Import: datetime [↗](user.py_docs.md#datetime)
+- **typing**: Import: typing [↗](user.py_docs.md#typing)
+- **Optional**: Import: Optional [↗](user.py_docs.md#optional)
+- **urllib.parse**: Import: urllib.parse [↗](user.py_docs.md#urllib-parse)
+- **quote_plus**: Import: quote_plus [↗](user.py_docs.md#quote-plus)
+- **autogpt_libs.auth.models**: Import: autogpt_libs.auth.models [↗](user.py_docs.md#autogpt-libs-auth-models)
+- **DEFAULT_USER_ID**: Import: DEFAULT_USER_ID [↗](user.py_docs.md#default-user-id)
+- **fastapi**: Import: fastapi [↗](user.py_docs.md#fastapi)
+- **HTTPException**: Import: HTTPException [↗](user.py_docs.md#httpexception)
+- **prisma.enums**: Import: prisma.enums [↗](user.py_docs.md#prisma-enums)
+- **NotificationType**: Import: NotificationType [↗](user.py_docs.md#notificationtype)
+- **prisma.models**: Import: prisma.models [↗](user.py_docs.md#prisma-models)
+- **User**: Import: User [↗](user.py_docs.md#user)
+- **prisma.types**: Import: prisma.types [↗](user.py_docs.md#prisma-types)
+- **JsonFilter**: Import: JsonFilter [↗](user.py_docs.md#jsonfilter)
+- **backend.data.db**: Import: backend.data.db [↗](user.py_docs.md#backend-data-db)
+- **prisma**: Import: prisma [↗](user.py_docs.md#prisma)
+- **backend.data.model**: Import: backend.data.model [↗](user.py_docs.md#backend-data-model)
+- **backend.data.notifications**: Import: backend.data.notifications [↗](user.py_docs.md#backend-data-notifications)
+- **NotificationPreference**: Import: NotificationPreference [↗](user.py_docs.md#notificationpreference)
+- **backend.util.cache**: Import: backend.util.cache [↗](user.py_docs.md#backend-util-cache)
+- **cached**: Import: cached [↗](user.py_docs.md#cached)
+- **backend.util.encryption**: Import: backend.util.encryption [↗](user.py_docs.md#backend-util-encryption)
+- **JSONCryptor**: Import: JSONCryptor [↗](user.py_docs.md#jsoncryptor)
+- **backend.util.exceptions**: Import: backend.util.exceptions [↗](user.py_docs.md#backend-util-exceptions)
+- **DatabaseError**: Import: DatabaseError [↗](user.py_docs.md#databaseerror)
+- **backend.util.json**: Import: backend.util.json [↗](user.py_docs.md#backend-util-json)
+- **SafeJson**: Import: SafeJson [↗](user.py_docs.md#safejson)
+- **backend.util.settings**: Import: backend.util.settings [↗](user.py_docs.md#backend-util-settings)
+- **Settings**: Import: Settings [↗](user.py_docs.md#settings)
+- **e**: Import: e [↗](user.py_docs.md#e)
+- **metadata**: Import: metadata [↗](user.py_docs.md#metadata)
+- **all**: Import: all [↗](user.py_docs.md#all)
+
+
+---
+*Total keywords extracted: 56*
+*Generated: 2025-11-15T12:56:32.504870*

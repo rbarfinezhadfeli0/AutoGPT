@@ -1,0 +1,67 @@
+# Keywords: request.py
+
+## File
+`autogpt_platform/backend/backend/util/request.py`
+
+## Keywords Index
+
+- **_is_ip_blocked**: Identifier: _is_ip_blocked [↗](request.py_docs.md#-is-ip-blocked)
+- **_remove_insecure_headers**: Identifier: _remove_insecure_headers [↗](request.py_docs.md#-remove-insecure-headers)
+- **HostResolver**: Identifier: HostResolver [↗](request.py_docs.md#hostresolver)
+- **__init__**: Identifier: __init__ [↗](request.py_docs.md#--init--)
+- **resolve**: Identifier: resolve [↗](request.py_docs.md#resolve)
+- **close**: Identifier: close [↗](request.py_docs.md#close)
+- **_resolve_host**: Identifier: _resolve_host [↗](request.py_docs.md#-resolve-host)
+- **validate_url**: Identifier: validate_url [↗](request.py_docs.md#validate-url)
+- **pin_url**: Identifier: pin_url [↗](request.py_docs.md#pin-url)
+- **Response**: Identifier: Response [↗](request.py_docs.md#response)
+- **json**: Identifier: json [↗](request.py_docs.md#json)
+- **text**: Identifier: text [↗](request.py_docs.md#text)
+- **ok**: Identifier: ok [↗](request.py_docs.md#ok)
+- **Requests**: Identifier: Requests [↗](request.py_docs.md#requests)
+- **request**: Identifier: request [↗](request.py_docs.md#request)
+- **_make_request**: Identifier: _make_request [↗](request.py_docs.md#-make-request)
+- **_request**: Identifier: _request [↗](request.py_docs.md#-request)
+- **get**: Identifier: get [↗](request.py_docs.md#get)
+- **post**: Identifier: post [↗](request.py_docs.md#post)
+- **put**: Identifier: put [↗](request.py_docs.md#put)
+- **delete**: Identifier: delete [↗](request.py_docs.md#delete)
+- **head**: Identifier: head [↗](request.py_docs.md#head)
+- **options**: Identifier: options [↗](request.py_docs.md#options)
+- **patch**: Identifier: patch [↗](request.py_docs.md#patch)
+- **asyncio**: Import: asyncio [↗](request.py_docs.md#asyncio)
+- **ipaddress**: Import: ipaddress [↗](request.py_docs.md#ipaddress)
+- **re**: Import: re [↗](request.py_docs.md#re)
+- **socket**: Import: socket [↗](request.py_docs.md#socket)
+- **ssl**: Import: ssl [↗](request.py_docs.md#ssl)
+- **io**: Import: io [↗](request.py_docs.md#io)
+- **BytesIO**: Import: BytesIO [↗](request.py_docs.md#bytesio)
+- **typing**: Import: typing [↗](request.py_docs.md#typing)
+- **Any**: Import: Any [↗](request.py_docs.md#any)
+- **urllib.parse**: Import: urllib.parse [↗](request.py_docs.md#urllib-parse)
+- **ParseResult**: Import: ParseResult [↗](request.py_docs.md#parseresult)
+- **quote**: Import: quote [↗](request.py_docs.md#quote)
+- **aiohttp**: Import: aiohttp [↗](request.py_docs.md#aiohttp)
+- **idna**: Import: idna [↗](request.py_docs.md#idna)
+- **FormData**: Import: FormData [↗](request.py_docs.md#formdata)
+- **tenacity**: Import: tenacity [↗](request.py_docs.md#tenacity)
+- **retry**: Import: retry [↗](request.py_docs.md#retry)
+- **backend.util.json**: Import: backend.util.json [↗](request.py_docs.md#backend-util-json)
+- **loads**: Import: loads [↗](request.py_docs.md#loads)
+- **old_url.**: Import: old_url. [↗](request.py_docs.md#old-url-)
+- **callers**: Import: callers [↗](request.py_docs.md#callers)
+- **the**: Import: the [↗](request.py_docs.md#the)
+- **headers**: Import: headers [↗](request.py_docs.md#headers)
+- **e**: Import: e [↗](request.py_docs.md#e)
+- **GET**: Constant: GET [↗](request.py_docs.md#get)
+- **POST**: Constant: POST [↗](request.py_docs.md#post)
+- **PUT**: Constant: PUT [↗](request.py_docs.md#put)
+- **DELETE**: Constant: DELETE [↗](request.py_docs.md#delete)
+- **HEAD**: Constant: HEAD [↗](request.py_docs.md#head)
+- **OPTIONS**: Constant: OPTIONS [↗](request.py_docs.md#options)
+- **PATCH**: Constant: PATCH [↗](request.py_docs.md#patch)
+
+
+---
+*Total keywords extracted: 55*
+*Generated: 2025-11-15T12:56:31.676243*

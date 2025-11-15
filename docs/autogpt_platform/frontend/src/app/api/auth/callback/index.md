@@ -1,0 +1,11 @@
+# Index: autogpt_platform/frontend/src/app/api/auth/callback
+
+## Subdirectories
+
+- [reset-password](./reset-password/index.md)
+
+## Files
+
+
+---
+*1 subdirectories, 0 files*

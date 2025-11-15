@@ -1,0 +1,67 @@
+# Keywords: test_json.py
+
+## File
+`autogpt_platform/backend/backend/util/test_json.py`
+
+## Keywords Index
+
+- **SamplePydanticModel**: Identifier: SamplePydanticModel [↗](test_json.py_docs.md#samplepydanticmodel)
+- **SampleModelWithNonSerializable**: Identifier: SampleModelWithNonSerializable [↗](test_json.py_docs.md#samplemodelwithnonserializable)
+- **TestSafeJson**: Identifier: TestSafeJson [↗](test_json.py_docs.md#testsafejson)
+- **test_safejson_returns_json_type**: Identifier: test_safejson_returns_json_type [↗](test_json.py_docs.md#test-safejson-returns-json-type)
+- **test_simple_dict_serialization**: Identifier: test_simple_dict_serialization [↗](test_json.py_docs.md#test-simple-dict-serialization)
+- **test_unicode_handling**: Identifier: test_unicode_handling [↗](test_json.py_docs.md#test-unicode-handling)
+- **test_nested_data_structures**: Identifier: test_nested_data_structures [↗](test_json.py_docs.md#test-nested-data-structures)
+- **test_pydantic_model_basic**: Identifier: test_pydantic_model_basic [↗](test_json.py_docs.md#test-pydantic-model-basic)
+- **test_pydantic_model_with_none_values**: Identifier: test_pydantic_model_with_none_values [↗](test_json.py_docs.md#test-pydantic-model-with-none-values)
+- **test_pydantic_model_with_datetime**: Identifier: test_pydantic_model_with_datetime [↗](test_json.py_docs.md#test-pydantic-model-with-datetime)
+- **test_non_serializable_values_in_dict**: Identifier: test_non_serializable_values_in_dict [↗](test_json.py_docs.md#test-non-serializable-values-in-dict)
+- **test_pydantic_model_with_non_serializable_fallback**: Identifier: test_pydantic_model_with_non_serializable_fallback [↗](test_json.py_docs.md#test-pydantic-model-with-non-serializable-fallback)
+- **test_empty_data_structures**: Identifier: test_empty_data_structures [↗](test_json.py_docs.md#test-empty-data-structures)
+- **test_complex_mixed_data**: Identifier: test_complex_mixed_data [↗](test_json.py_docs.md#test-complex-mixed-data)
+- **test_list_of_pydantic_models**: Identifier: test_list_of_pydantic_models [↗](test_json.py_docs.md#test-list-of-pydantic-models)
+- **test_edge_case_circular_reference_protection**: Identifier: test_edge_case_circular_reference_protection [↗](test_json.py_docs.md#test-edge-case-circular-reference-protection)
+- **test_large_data_structure**: Identifier: test_large_data_structure [↗](test_json.py_docs.md#test-large-data-structure)
+- **test_special_characters_and_encoding**: Identifier: test_special_characters_and_encoding [↗](test_json.py_docs.md#test-special-characters-and-encoding)
+- **test_numeric_edge_cases**: Identifier: test_numeric_edge_cases [↗](test_json.py_docs.md#test-numeric-edge-cases)
+- **test_boolean_and_null_values**: Identifier: test_boolean_and_null_values [↗](test_json.py_docs.md#test-boolean-and-null-values)
+- **test_control_character_sanitization**: Identifier: test_control_character_sanitization [↗](test_json.py_docs.md#test-control-character-sanitization)
+- **test_web_scraping_content_sanitization**: Identifier: test_web_scraping_content_sanitization [↗](test_json.py_docs.md#test-web-scraping-content-sanitization)
+- **test_legitimate_code_preservation**: Identifier: test_legitimate_code_preservation [↗](test_json.py_docs.md#test-legitimate-code-preservation)
+- **test_legitimate_json_escapes_preservation**: Identifier: test_legitimate_json_escapes_preservation [↗](test_json.py_docs.md#test-legitimate-json-escapes-preservation)
+- **test_regex_patterns_dont_over_match**: Identifier: test_regex_patterns_dont_over_match [↗](test_json.py_docs.md#test-regex-patterns-dont-over-match)
+- **test_programming_code_preservation**: Identifier: test_programming_code_preservation [↗](test_json.py_docs.md#test-programming-code-preservation)
+- **path**: Identifier: path [↗](test_json.py_docs.md#path)
+- **test_only_problematic_sequences_removed**: Identifier: test_only_problematic_sequences_removed [↗](test_json.py_docs.md#test-only-problematic-sequences-removed)
+- **test_invalid_escape_error_prevention**: Identifier: test_invalid_escape_error_prevention [↗](test_json.py_docs.md#test-invalid-escape-error-prevention)
+- **test_dict_containing_pydantic_models**: Identifier: test_dict_containing_pydantic_models [↗](test_json.py_docs.md#test-dict-containing-pydantic-models)
+- **test_nested_pydantic_in_dict**: Identifier: test_nested_pydantic_in_dict [↗](test_json.py_docs.md#test-nested-pydantic-in-dict)
+- **test_list_containing_pydantic_models_in_dict**: Identifier: test_list_containing_pydantic_models_in_dict [↗](test_json.py_docs.md#test-list-containing-pydantic-models-in-dict)
+- **test_credentials_meta_input_scenario**: Identifier: test_credentials_meta_input_scenario [↗](test_json.py_docs.md#test-credentials-meta-input-scenario)
+- **MockCredentialsMetaInput**: Identifier: MockCredentialsMetaInput [↗](test_json.py_docs.md#mockcredentialsmetainput)
+- **test_mixed_pydantic_and_primitives**: Identifier: test_mixed_pydantic_and_primitives [↗](test_json.py_docs.md#test-mixed-pydantic-and-primitives)
+- **test_pydantic_model_with_control_chars_in_dict**: Identifier: test_pydantic_model_with_control_chars_in_dict [↗](test_json.py_docs.md#test-pydantic-model-with-control-chars-in-dict)
+- **test_deeply_nested_pydantic_models_control_char_sanitization**: Identifier: test_deeply_nested_pydantic_models_control_char_sanitization [↗](test_json.py_docs.md#test-deeply-nested-pydantic-models-control-char-sanitization)
+- **InnerModel**: Identifier: InnerModel [↗](test_json.py_docs.md#innermodel)
+- **MiddleModel**: Identifier: MiddleModel [↗](test_json.py_docs.md#middlemodel)
+- **OuterModel**: Identifier: OuterModel [↗](test_json.py_docs.md#outermodel)
+- **datetime**: Import: datetime [↗](test_json.py_docs.md#datetime)
+- **typing**: Import: typing [↗](test_json.py_docs.md#typing)
+- **Any**: Import: Any [↗](test_json.py_docs.md#any)
+- **prisma**: Import: prisma [↗](test_json.py_docs.md#prisma)
+- **Json**: Import: Json [↗](test_json.py_docs.md#json)
+- **pydantic**: Import: pydantic [↗](test_json.py_docs.md#pydantic)
+- **BaseModel**: Import: BaseModel [↗](test_json.py_docs.md#basemodel)
+- **backend.util.json**: Import: backend.util.json [↗](test_json.py_docs.md#backend-util-json)
+- **SafeJson**: Import: SafeJson [↗](test_json.py_docs.md#safejson)
+- **SearchTheWebBlock**: Import: SearchTheWebBlock [↗](test_json.py_docs.md#searchthewebblock)
+- **the**: Import: the [↗](test_json.py_docs.md#the)
+- **json**: Import: json [↗](test_json.py_docs.md#json)
+- **PR**: Import: PR [↗](test_json.py_docs.md#pr)
+- **create_graph_execution**: Import: create_graph_execution [↗](test_json.py_docs.md#create-graph-execution)
+- **LIKE**: Constant: LIKE [↗](test_json.py_docs.md#like)
+
+
+---
+*Total keywords extracted: 55*
+*Generated: 2025-11-15T12:56:31.655001*

@@ -1,0 +1,66 @@
+# Keywords: api_key_auth_test.py
+
+## File
+`autogpt_platform/backend/backend/server/utils/api_key_auth_test.py`
+
+## Keywords Index
+
+- **mock_request**: Identifier: mock_request [↗](api_key_auth_test.py_docs.md#mock-request)
+- **api_key_auth**: Identifier: api_key_auth [↗](api_key_auth_test.py_docs.md#api-key-auth)
+- **api_key_auth_custom_validator**: Identifier: api_key_auth_custom_validator [↗](api_key_auth_test.py_docs.md#api-key-auth-custom-validator)
+- **custom_validator**: Identifier: custom_validator [↗](api_key_auth_test.py_docs.md#custom-validator)
+- **api_key_auth_async_validator**: Identifier: api_key_auth_async_validator [↗](api_key_auth_test.py_docs.md#api-key-auth-async-validator)
+- **async_validator**: Identifier: async_validator [↗](api_key_auth_test.py_docs.md#async-validator)
+- **api_key_auth_object_validator**: Identifier: api_key_auth_object_validator [↗](api_key_auth_test.py_docs.md#api-key-auth-object-validator)
+- **object_validator**: Identifier: object_validator [↗](api_key_auth_test.py_docs.md#object-validator)
+- **test_init_with_expected_token**: Identifier: test_init_with_expected_token [↗](api_key_auth_test.py_docs.md#test-init-with-expected-token)
+- **test_init_with_custom_validator**: Identifier: test_init_with_custom_validator [↗](api_key_auth_test.py_docs.md#test-init-with-custom-validator)
+- **validator**: Identifier: validator [↗](api_key_auth_test.py_docs.md#validator)
+- **test_init_with_custom_parameters**: Identifier: test_init_with_custom_parameters [↗](api_key_auth_test.py_docs.md#test-init-with-custom-parameters)
+- **test_scheme_name_generation**: Identifier: test_scheme_name_generation [↗](api_key_auth_test.py_docs.md#test-scheme-name-generation)
+- **test_api_key_missing**: Identifier: test_api_key_missing [↗](api_key_auth_test.py_docs.md#test-api-key-missing)
+- **method**: Identifier: method [↗](api_key_auth_test.py_docs.md#method)
+- **test_api_key_valid**: Identifier: test_api_key_valid [↗](api_key_auth_test.py_docs.md#test-api-key-valid)
+- **to**: Identifier: to [↗](api_key_auth_test.py_docs.md#to)
+- **test_api_key_invalid**: Identifier: test_api_key_invalid [↗](api_key_auth_test.py_docs.md#test-api-key-invalid)
+- **test_custom_status_and_message**: Identifier: test_custom_status_and_message [↗](api_key_auth_test.py_docs.md#test-custom-status-and-message)
+- **test_custom_sync_validator**: Identifier: test_custom_sync_validator [↗](api_key_auth_test.py_docs.md#test-custom-sync-validator)
+- **test_custom_sync_validator_invalid**: Identifier: test_custom_sync_validator_invalid [↗](api_key_auth_test.py_docs.md#test-custom-sync-validator-invalid)
+- **test_custom_async_validator**: Identifier: test_custom_async_validator [↗](api_key_auth_test.py_docs.md#test-custom-async-validator)
+- **test_custom_async_validator_invalid**: Identifier: test_custom_async_validator_invalid [↗](api_key_auth_test.py_docs.md#test-custom-async-validator-invalid)
+- **test_validator_returns_object**: Identifier: test_validator_returns_object [↗](api_key_auth_test.py_docs.md#test-validator-returns-object)
+- **test_validator_returns_none**: Identifier: test_validator_returns_none [↗](api_key_auth_test.py_docs.md#test-validator-returns-none)
+- **test_validator_database_lookup_simulation**: Identifier: test_validator_database_lookup_simulation [↗](api_key_auth_test.py_docs.md#test-validator-database-lookup-simulation)
+- **db_validator**: Identifier: db_validator [↗](api_key_auth_test.py_docs.md#db-validator)
+- **test_default_validator_key_valid**: Identifier: test_default_validator_key_valid [↗](api_key_auth_test.py_docs.md#test-default-validator-key-valid)
+- **test_default_validator_key_invalid**: Identifier: test_default_validator_key_invalid [↗](api_key_auth_test.py_docs.md#test-default-validator-key-invalid)
+- **test_default_validator_missing_expected_token**: Identifier: test_default_validator_missing_expected_token [↗](api_key_auth_test.py_docs.md#test-default-validator-missing-expected-token)
+- **test_default_validator_uses_constant_time_comparison**: Identifier: test_default_validator_uses_constant_time_comparison [↗](api_key_auth_test.py_docs.md#test-default-validator-uses-constant-time-comparison)
+- **test_api_key_empty**: Identifier: test_api_key_empty [↗](api_key_auth_test.py_docs.md#test-api-key-empty)
+- **test_api_key_whitespace_only**: Identifier: test_api_key_whitespace_only [↗](api_key_auth_test.py_docs.md#test-api-key-whitespace-only)
+- **test_api_key_very_long**: Identifier: test_api_key_very_long [↗](api_key_auth_test.py_docs.md#test-api-key-very-long)
+- **test_api_key_with_null_bytes**: Identifier: test_api_key_with_null_bytes [↗](api_key_auth_test.py_docs.md#test-api-key-with-null-bytes)
+- **test_api_key_with_control_characters**: Identifier: test_api_key_with_control_characters [↗](api_key_auth_test.py_docs.md#test-api-key-with-control-characters)
+- **test_api_key_with_unicode_characters**: Identifier: test_api_key_with_unicode_characters [↗](api_key_auth_test.py_docs.md#test-api-key-with-unicode-characters)
+- **test_api_key_with_unicode_characters_normalization_attack**: Identifier: test_api_key_with_unicode_characters_normalization_attack [↗](api_key_auth_test.py_docs.md#test-api-key-with-unicode-characters-normalization-attack)
+- **test_api_key_with_binary_data**: Identifier: test_api_key_with_binary_data [↗](api_key_auth_test.py_docs.md#test-api-key-with-binary-data)
+- **test_api_key_with_regex_dos_attack_pattern**: Identifier: test_api_key_with_regex_dos_attack_pattern [↗](api_key_auth_test.py_docs.md#test-api-key-with-regex-dos-attack-pattern)
+- **test_api_keys_with_newline_variations**: Identifier: test_api_keys_with_newline_variations [↗](api_key_auth_test.py_docs.md#test-api-keys-with-newline-variations)
+- **unittest.mock**: Import: unittest.mock [↗](api_key_auth_test.py_docs.md#unittest-mock)
+- **Mock**: Import: Mock [↗](api_key_auth_test.py_docs.md#mock)
+- **pytest**: Import: pytest [↗](api_key_auth_test.py_docs.md#pytest)
+- **fastapi**: Import: fastapi [↗](api_key_auth_test.py_docs.md#fastapi)
+- **HTTPException**: Import: HTTPException [↗](api_key_auth_test.py_docs.md#httpexception)
+- **starlette.status**: Import: starlette.status [↗](api_key_auth_test.py_docs.md#starlette-status)
+- **HTTP_401_UNAUTHORIZED**: Import: HTTP_401_UNAUTHORIZED [↗](api_key_auth_test.py_docs.md#http-401-unauthorized)
+- **backend.server.utils.api_key_auth**: Import: backend.server.utils.api_key_auth [↗](api_key_auth_test.py_docs.md#backend-server-utils-api-key-auth)
+- **APIKeyAuthenticator**: Import: APIKeyAuthenticator [↗](api_key_auth_test.py_docs.md#apikeyauthenticator)
+- **backend.util.exceptions**: Import: backend.util.exceptions [↗](api_key_auth_test.py_docs.md#backend-util-exceptions)
+- **MissingConfigError**: Import: MissingConfigError [↗](api_key_auth_test.py_docs.md#missingconfigerror)
+- **validator.**: Import: validator. [↗](api_key_auth_test.py_docs.md#validator-)
+- **request.**: Import: request. [↗](api_key_auth_test.py_docs.md#request-)
+
+
+---
+*Total keywords extracted: 54*
+*Generated: 2025-11-15T12:56:32.322705*

@@ -1,0 +1,68 @@
+# Keywords: test_sdk_block_creation.py
+
+## File
+`autogpt_platform/backend/test/sdk/test_sdk_block_creation.py`
+
+## Keywords Index
+
+- **TestBasicBlockCreation**: Identifier: TestBasicBlockCreation [↗](test_sdk_block_creation.py_docs.md#testbasicblockcreation)
+- **test_simple_block**: Identifier: test_simple_block [↗](test_sdk_block_creation.py_docs.md#test-simple-block)
+- **SimpleBlock**: Identifier: SimpleBlock [↗](test_sdk_block_creation.py_docs.md#simpleblock)
+- **Input**: Identifier: Input [↗](test_sdk_block_creation.py_docs.md#input)
+- **Output**: Identifier: Output [↗](test_sdk_block_creation.py_docs.md#output)
+- **__init__**: Identifier: __init__ [↗](test_sdk_block_creation.py_docs.md#--init--)
+- **run**: Identifier: run [↗](test_sdk_block_creation.py_docs.md#run)
+- **test_block_with_credentials**: Identifier: test_block_with_credentials [↗](test_sdk_block_creation.py_docs.md#test-block-with-credentials)
+- **APIBlock**: Identifier: APIBlock [↗](test_sdk_block_creation.py_docs.md#apiblock)
+- **test_block_with_multiple_outputs**: Identifier: test_block_with_multiple_outputs [↗](test_sdk_block_creation.py_docs.md#test-block-with-multiple-outputs)
+- **MultiOutputBlock**: Identifier: MultiOutputBlock [↗](test_sdk_block_creation.py_docs.md#multioutputblock)
+- **TestBlockWithProvider**: Identifier: TestBlockWithProvider [↗](test_sdk_block_creation.py_docs.md#testblockwithprovider)
+- **test_block_using_provider**: Identifier: test_block_using_provider [↗](test_sdk_block_creation.py_docs.md#test-block-using-provider)
+- **TestServiceBlock**: Identifier: TestServiceBlock [↗](test_sdk_block_creation.py_docs.md#testserviceblock)
+- **TestComplexBlockScenarios**: Identifier: TestComplexBlockScenarios [↗](test_sdk_block_creation.py_docs.md#testcomplexblockscenarios)
+- **test_block_with_optional_fields**: Identifier: test_block_with_optional_fields [↗](test_sdk_block_creation.py_docs.md#test-block-with-optional-fields)
+- **OptionalFieldBlock**: Identifier: OptionalFieldBlock [↗](test_sdk_block_creation.py_docs.md#optionalfieldblock)
+- **test_block_with_complex_types**: Identifier: test_block_with_complex_types [↗](test_sdk_block_creation.py_docs.md#test-block-with-complex-types)
+- **ComplexBlock**: Identifier: ComplexBlock [↗](test_sdk_block_creation.py_docs.md#complexblock)
+- **test_block_error_handling**: Identifier: test_block_error_handling [↗](test_sdk_block_creation.py_docs.md#test-block-error-handling)
+- **ErrorHandlingBlock**: Identifier: ErrorHandlingBlock [↗](test_sdk_block_creation.py_docs.md#errorhandlingblock)
+- **test_block_error_field_override**: Identifier: test_block_error_field_override [↗](test_sdk_block_creation.py_docs.md#test-block-error-field-override)
+- **ErrorFieldOverrideBlock**: Identifier: ErrorFieldOverrideBlock [↗](test_sdk_block_creation.py_docs.md#errorfieldoverrideblock)
+- **error**: Identifier: error [↗](test_sdk_block_creation.py_docs.md#error)
+- **FlexibleErrorBlock**: Identifier: FlexibleErrorBlock [↗](test_sdk_block_creation.py_docs.md#flexibleerrorblock)
+- **TestAuthenticationVariants**: Identifier: TestAuthenticationVariants [↗](test_sdk_block_creation.py_docs.md#testauthenticationvariants)
+- **test_oauth_block_with_scopes**: Identifier: test_oauth_block_with_scopes [↗](test_sdk_block_creation.py_docs.md#test-oauth-block-with-scopes)
+- **oauth_provider**: Identifier: oauth_provider [↗](test_sdk_block_creation.py_docs.md#oauth-provider)
+- **OAuthScopedBlock**: Identifier: OAuthScopedBlock [↗](test_sdk_block_creation.py_docs.md#oauthscopedblock)
+- **test_mixed_auth_block**: Identifier: test_mixed_auth_block [↗](test_sdk_block_creation.py_docs.md#test-mixed-auth-block)
+- **MixedAuthBlock**: Identifier: MixedAuthBlock [↗](test_sdk_block_creation.py_docs.md#mixedauthblock)
+- **used**: Identifier: used [↗](test_sdk_block_creation.py_docs.md#used)
+- **test_multiple_credentials_block**: Identifier: test_multiple_credentials_block [↗](test_sdk_block_creation.py_docs.md#test-multiple-credentials-block)
+- **MultiCredentialBlock**: Identifier: MultiCredentialBlock [↗](test_sdk_block_creation.py_docs.md#multicredentialblock)
+- **test_oauth_scope_validation**: Identifier: test_oauth_scope_validation [↗](test_sdk_block_creation.py_docs.md#test-oauth-scope-validation)
+- **ScopeValidationBlock**: Identifier: ScopeValidationBlock [↗](test_sdk_block_creation.py_docs.md#scopevalidationblock)
+- **typing**: Import: typing [↗](test_sdk_block_creation.py_docs.md#typing)
+- **Any**: Import: Any [↗](test_sdk_block_creation.py_docs.md#any)
+- **pytest**: Import: pytest [↗](test_sdk_block_creation.py_docs.md#pytest)
+- **backend.sdk**: Import: backend.sdk [↗](test_sdk_block_creation.py_docs.md#backend-sdk)
+- **test_api**: Import: test_api [↗](test_sdk_block_creation.py_docs.md#test-api)
+- **BlockSchemaOutput.**: Import: BlockSchemaOutput. [↗](test_sdk_block_creation.py_docs.md#blockschemaoutput-)
+- **BlockSchemaOutput**: Import: BlockSchemaOutput [↗](test_sdk_block_creation.py_docs.md#blockschemaoutput)
+- **OAuth2Credentials**: Import: OAuth2Credentials [↗](test_sdk_block_creation.py_docs.md#oauth2credentials)
+- **these**: Import: these [↗](test_sdk_block_creation.py_docs.md#these)
+- **ProviderBuilder**: Import: ProviderBuilder [↗](test_sdk_block_creation.py_docs.md#providerbuilder)
+- **multiple**: Import: multiple [↗](test_sdk_block_creation.py_docs.md#multiple)
+- **both**: Import: both [↗](test_sdk_block_creation.py_docs.md#both)
+- **primary**: Import: primary [↗](test_sdk_block_creation.py_docs.md#primary)
+- **secondary**: Import: secondary [↗](test_sdk_block_creation.py_docs.md#secondary)
+- **NO_ERROR**: Constant: NO_ERROR [↗](test_sdk_block_creation.py_docs.md#no-error)
+- **TEST_OAUTH_API**: Constant: TEST_OAUTH_API [↗](test_sdk_block_creation.py_docs.md#test-oauth-api)
+- **MIXED_API_KEY**: Constant: MIXED_API_KEY [↗](test_sdk_block_creation.py_docs.md#mixed-api-key)
+- **PRIMARY_API_KEY**: Constant: PRIMARY_API_KEY [↗](test_sdk_block_creation.py_docs.md#primary-api-key)
+- **SECONDARY_API_KEY**: Constant: SECONDARY_API_KEY [↗](test_sdk_block_creation.py_docs.md#secondary-api-key)
+- **SCOPED_OAUTH_KEY**: Constant: SCOPED_OAUTH_KEY [↗](test_sdk_block_creation.py_docs.md#scoped-oauth-key)
+
+
+---
+*Total keywords extracted: 56*
+*Generated: 2025-11-15T12:56:31.324659*

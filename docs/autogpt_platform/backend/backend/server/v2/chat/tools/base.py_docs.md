@@ -1,0 +1,188 @@
+# Documentation: base.py
+
+## File Metadata
+- **Path**: `autogpt_platform/backend/backend/server/v2/chat/tools/base.py`
+- **Size**: 3571 bytes
+- **Lines**: 120
+- **Type**: .py
+- **Last Modified**: 2025-11-15T12:52:23.148889
+
+## Original Source
+
+```python
+"""Base classes and shared utilities for chat tools."""
+
+import logging
+from typing import Any
+
+from openai.types.chat import ChatCompletionToolParam
+
+from backend.server.v2.chat.model import ChatSession
+from backend.server.v2.chat.response_model import StreamToolExecutionResult
+
+from .models import ErrorResponse, NeedLoginResponse, ToolResponseBase
+
+logger = logging.getLogger(__name__)
+
+
+class BaseTool:
+    """Base class for all chat tools."""
+
+    @property
+    def name(self) -> str:
+        """Tool name for OpenAI function calling."""
+        raise NotImplementedError
+
+    @property
+    def description(self) -> str:
+        """Tool description for OpenAI."""
+        raise NotImplementedError
+
+    @property
+    def parameters(self) -> dict[str, Any]:
+        """Tool parameters schema for OpenAI."""
+        raise NotImplementedError
+
+    @property
+    def requires_auth(self) -> bool:
+        """Whether this tool requires authentication."""
+        return False
+
+    def as_openai_tool(self) -> ChatCompletionToolParam:
+        """Convert to OpenAI tool format."""
+        return ChatCompletionToolParam(
+            type="function",
+            function={
+                "name": self.name,
+                "description": self.description,
+                "parameters": self.parameters,
+            },
+        )
+
+    async def execute(
+        self,
+        user_id: str | None,
+        session: ChatSession,
+        tool_call_id: str,
+        **kwargs,
+    ) -> StreamToolExecutionResult:
+        """Execute the tool with authentication check.
+
+        Args:
+            user_id: User ID (may be anonymous like "anon_123")
+            session_id: Chat session ID
+            **kwargs: Tool-specific parameters
+
+        Returns:
+            Pydantic response object
+
+        """
+        if self.requires_auth and not user_id:
+            logger.error(
+                f"Attempted tool call for {self.name} but user not authenticated"
+            )
+            return StreamToolExecutionResult(
+                tool_id=tool_call_id,
+                tool_name=self.name,
+                result=NeedLoginResponse(
+                    message=f"Please sign in to use {self.name}",
+                    session_id=session.session_id,
+                ).model_dump_json(),
+                success=False,
+            )
+
+        try:
+            result = await self._execute(user_id, session, **kwargs)
+            return StreamToolExecutionResult(
+                tool_id=tool_call_id,
+                tool_name=self.name,
+                result=result.model_dump_json(),
+            )
+        except Exception as e:
+            logger.error(f"Error in {self.name}: {e}", exc_info=True)
+            return StreamToolExecutionResult(
+                tool_id=tool_call_id,
+                tool_name=self.name,
+                result=ErrorResponse(
+                    message=f"An error occurred while executing {self.name}",
+                    error=str(e),
+                    session_id=session.session_id,
+                ).model_dump_json(),
+                success=False,
+            )
+
+    async def _execute(
+        self,
+        user_id: str | None,
+        session: ChatSession,
+        **kwargs,
+    ) -> ToolResponseBase:
+        """Internal execution logic to be implemented by subclasses.
+
+        Args:
+            user_id: User ID (authenticated or anonymous)
+            session_id: Chat session ID
+            **kwargs: Tool-specific parameters
+
+        Returns:
+            Pydantic response object
+
+        """
+        raise NotImplementedError
+
+```
+
+
+
+## Overview
+
+"""Base classes and shared utilities for chat tools."""
+"""Base class for all chat tools."""
+"""Tool name for OpenAI function calling."""
+"""Tool description for OpenAI."""
+"""Tool parameters schema for OpenAI."""
+"""Whether this tool requires authentication."""
+"""Convert to OpenAI tool format."""
+
+## Detailed Analysis
+
+- Functions defined: 7
+- Classes defined: 2
+- Import statements: 11
+
+### Classes
+
+- `BaseTool`
+- `for`
+
+### Functions
+
+- `name`
+- `description`
+- `parameters`
+- `requires_auth`
+- `as_openai_tool`
+- `execute`
+- `_execute`
+
+## Related Files
+
+See folder index: [autogpt_platform/backend/backend/server/v2/chat/tools/index.md](./index.md)
+
+## Usage & Examples
+
+This file is part of the AutoGPT project. Refer to the main repository documentation for usage examples.
+
+## Performance & Security Notes
+
+- File size: 3.49 KB
+- Security: Review for sensitive data before deployment
+- No automated security scan performed (manual review recommended)
+
+## Testing
+
+Refer to test files in the same directory or `tests/` folder if available.
+
+---
+*Generated by World's Best Repo Book Generator*
+*Timestamp: 2025-11-15T12:56:32.401097*

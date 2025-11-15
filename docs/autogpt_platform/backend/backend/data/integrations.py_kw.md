@@ -1,0 +1,65 @@
+# Keywords: integrations.py
+
+## File
+`autogpt_platform/backend/backend/data/integrations.py`
+
+## Keywords Index
+
+- **Webhook**: Identifier: Webhook [↗](integrations.py_docs.md#webhook)
+- **url**: Identifier: url [↗](integrations.py_docs.md#url)
+- **from_db**: Identifier: from_db [↗](integrations.py_docs.md#from-db)
+- **WebhookWithRelations**: Identifier: WebhookWithRelations [↗](integrations.py_docs.md#webhookwithrelations)
+- **create_webhook**: Identifier: create_webhook [↗](integrations.py_docs.md#create-webhook)
+- **get_webhook**: Identifier: get_webhook [↗](integrations.py_docs.md#get-webhook)
+- **get_all_webhooks_by_creds**: Identifier: get_all_webhooks_by_creds [↗](integrations.py_docs.md#get-all-webhooks-by-creds)
+- **find_webhook_by_credentials_and_props**: Identifier: find_webhook_by_credentials_and_props [↗](integrations.py_docs.md#find-webhook-by-credentials-and-props)
+- **find_webhook_by_graph_and_props**: Identifier: find_webhook_by_graph_and_props [↗](integrations.py_docs.md#find-webhook-by-graph-and-props)
+- **update_webhook**: Identifier: update_webhook [↗](integrations.py_docs.md#update-webhook)
+- **find_webhooks_by_graph_id**: Identifier: find_webhooks_by_graph_id [↗](integrations.py_docs.md#find-webhooks-by-graph-id)
+- **unlink_webhook_from_graph**: Identifier: unlink_webhook_from_graph [↗](integrations.py_docs.md#unlink-webhook-from-graph)
+- **delete_webhook**: Identifier: delete_webhook [↗](integrations.py_docs.md#delete-webhook)
+- **WebhookEvent**: Identifier: WebhookEvent [↗](integrations.py_docs.md#webhookevent)
+- **WebhookEventBus**: Identifier: WebhookEventBus [↗](integrations.py_docs.md#webhookeventbus)
+- **event_bus_name**: Identifier: event_bus_name [↗](integrations.py_docs.md#event-bus-name)
+- **publish_webhook_event**: Identifier: publish_webhook_event [↗](integrations.py_docs.md#publish-webhook-event)
+- **listen_for_webhook_events**: Identifier: listen_for_webhook_events [↗](integrations.py_docs.md#listen-for-webhook-events)
+- **wait_for_webhook_event**: Identifier: wait_for_webhook_event [↗](integrations.py_docs.md#wait-for-webhook-event)
+- **logging**: Import: logging [↗](integrations.py_docs.md#logging)
+- **typing**: Import: typing [↗](integrations.py_docs.md#typing)
+- **AsyncGenerator**: Import: AsyncGenerator [↗](integrations.py_docs.md#asyncgenerator)
+- **prisma.models**: Import: prisma.models [↗](integrations.py_docs.md#prisma-models)
+- **AgentNode**: Import: AgentNode [↗](integrations.py_docs.md#agentnode)
+- **prisma.types**: Import: prisma.types [↗](integrations.py_docs.md#prisma-types)
+- **pydantic**: Import: pydantic [↗](integrations.py_docs.md#pydantic)
+- **Field**: Import: Field [↗](integrations.py_docs.md#field)
+- **backend.data.event_bus**: Import: backend.data.event_bus [↗](integrations.py_docs.md#backend-data-event-bus)
+- **AsyncRedisEventBus**: Import: AsyncRedisEventBus [↗](integrations.py_docs.md#asyncrediseventbus)
+- **backend.data.includes**: Import: backend.data.includes [↗](integrations.py_docs.md#backend-data-includes)
+- **backend.integrations.creds_manager**: Import: backend.integrations.creds_manager [↗](integrations.py_docs.md#backend-integrations-creds-manager)
+- **IntegrationCredentialsManager**: Import: IntegrationCredentialsManager [↗](integrations.py_docs.md#integrationcredentialsmanager)
+- **backend.integrations.providers**: Import: backend.integrations.providers [↗](integrations.py_docs.md#backend-integrations-providers)
+- **ProviderName**: Import: ProviderName [↗](integrations.py_docs.md#providername)
+- **backend.integrations.webhooks**: Import: backend.integrations.webhooks [↗](integrations.py_docs.md#backend-integrations-webhooks)
+- **get_webhook_manager**: Import: get_webhook_manager [↗](integrations.py_docs.md#get-webhook-manager)
+- **backend.integrations.webhooks.utils**: Import: backend.integrations.webhooks.utils [↗](integrations.py_docs.md#backend-integrations-webhooks-utils)
+- **webhook_ingress_url**: Import: webhook_ingress_url [↗](integrations.py_docs.md#webhook-ingress-url)
+- **backend.server.v2.library.model**: Import: backend.server.v2.library.model [↗](integrations.py_docs.md#backend-server-v2-library-model)
+- **LibraryAgentPreset**: Import: LibraryAgentPreset [↗](integrations.py_docs.md#libraryagentpreset)
+- **backend.util.exceptions**: Import: backend.util.exceptions [↗](integrations.py_docs.md#backend-util-exceptions)
+- **NotFoundError**: Import: NotFoundError [↗](integrations.py_docs.md#notfounderror)
+- **backend.util.json**: Import: backend.util.json [↗](integrations.py_docs.md#backend-util-json)
+- **SafeJson**: Import: SafeJson [↗](integrations.py_docs.md#safejson)
+- **BaseDbModel**: Import: BaseDbModel [↗](integrations.py_docs.md#basedbmodel)
+- **NodeModel**: Import: NodeModel [↗](integrations.py_docs.md#nodemodel)
+- **all**: Import: all [↗](integrations.py_docs.md#all)
+- **user_id**: Import: user_id [↗](integrations.py_docs.md#user-id)
+- **backend.data.graph**: Import: backend.data.graph [↗](integrations.py_docs.md#backend-data-graph)
+- **set_node_webhook**: Import: set_node_webhook [↗](integrations.py_docs.md#set-node-webhook)
+- **backend.server.v2.library.db**: Import: backend.server.v2.library.db [↗](integrations.py_docs.md#backend-server-v2-library-db)
+- **set_preset_webhook**: Import: set_preset_webhook [↗](integrations.py_docs.md#set-preset-webhook)
+- **each**: Import: each [↗](integrations.py_docs.md#each)
+
+
+---
+*Total keywords extracted: 53*
+*Generated: 2025-11-15T12:56:32.532547*
